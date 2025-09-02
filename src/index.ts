@@ -1,3 +1,5 @@
+import { someExport } from "@/otherFile";
+
 export function myFunction() {
-  return 'Hello, world!'
+  console.log(someExport);
 }
